@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>貝斯技巧介紹</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-bg {
+            background-image: linear-gradient(to right, #4b5563, #1f2937);
+        }
+        /* For responsive iframe embeds */
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header Section -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto p-6 flex justify-between items-center">
+            <h1 class="text-3xl font-bold">貝斯技巧介紹</h1>
+            <nav>
+                <ul class="flex space-x-4">
+                    <li><a href="#palm-muting" class="hover:text-gray-300 transition-colors">右手悶音</a></li>
+                    <li><a href="#slap-pop" class="hover:text-gray-300 transition-colors">Slap Pop</a></li>
+                    <li><a href="#double-thumb" class="hover:text-gray-300 transition-colors">Double Thumb</a></li>
+                    <li><a href="#fretting-muting" class="hover:text-gray-300 transition-colors">左手悶音</a></li>
+                    <li><a href="#slap-doubles" class="hover:text-gray-300 transition-colors">Slap雙音</a></li>
+                    <li><a href="#hammer-ons" class="hover:text-gray-300 transition-colors">搥弦</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="container mx-auto p-6 mt-8">
+
+        <!-- Technique Card: 右手悶音 -->
+        <section id="palm-muting" class="bg-white rounded-xl shadow-lg p-8 mb-8 hover:shadow-2xl transition-shadow duration-300">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">1. 右手悶音（Palm Muting）</h2>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                這是一種用右手手掌側邊輕輕放在琴弦上，靠近琴橋的位置，來降低音色延續性並產生短促、有彈性的悶音效果的技巧。
+                這種技巧常用於搖滾和 Funk 等音樂風格，可以讓音符聽起來更有力、更有節奏感。
+            </p>
+        </section>
+
+        <!-- Technique Card: Slap Pop -->
+        <section id="slap-pop" class="bg-white rounded-xl shadow-lg p-8 mb-8 hover:shadow-2xl transition-shadow duration-300">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">2. Slap Pop</h2>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                這是一組技術，由拍弦（Slap）和勾弦（Pop）組成，可以製造出有打擊樂效果的獨特聲音。通常，Slap是用拇指側面拍打琴弦，產生低沉的聲音；Pop則是用食指或中指勾起琴弦，讓其彈回撞擊指板，產生清脆的高頻聲。
+            </p>
+        </section>
+
+        <!-- Technique Card: Double Thumb -->
+        <section id="double-thumb" class="bg-white rounded-xl shadow-lg p-8 mb-8 hover:shadow-2xl transition-shadow duration-300">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">3. Double Thumb</h2>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                這是 Slap 的進階技巧。傳統 Slap 是拇指從上往下拍弦，Double Thumb 則是在拍弦之後，拇指再從下往上撥弦，形成「下-上」的快速動作，可以顯著提升速度，讓演奏聽起來更流暢。
+            </p>
+        </section>
+
+        <!-- Technique Card: 左手悶音 -->
+        <section id="fretting-muting" class="bg-white rounded-xl shadow-lg p-8 mb-8 hover:shadow-2xl transition-shadow duration-300">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">4. 左手悶音（Fretting Hand Muting）</h2>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                這是用左手按弦手指的指尖或指腹，輕輕觸碰不需發聲的琴弦，來避免其產生共鳴的技巧。這種技巧能讓演奏更乾淨，特別是在演奏 Slap 或快速樂句時，能有效地控制音色。
+            </p>
+        </section>
+
+        <!-- Technique Card: Slap雙音 -->
+        <section id="slap-doubles" class="bg-white rounded-xl shadow-lg p-8 mb-8 hover:shadow-2xl transition-shadow duration-300">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Slap雙音（Slap Doubles）</h2>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                這是一種利用 Slap 技巧同時彈奏兩個音的技巧。通常是食指和中指同時勾住兩根琴弦進行 Pop，或是用拇指同時拍打兩根琴弦進行 Slap，可以製造出更飽滿、更有力量的聲音。
+            </p>
+        </section>
+
+        <!-- Technique Card: 搥弦 -->
+        <section id="hammer-ons" class="bg-white rounded-xl shadow-lg p-8 mb-8 hover:shadow-2xl transition-shadow duration-300">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">6. 搥弦（Hammer-ons）</h2>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                這是一種連奏技巧。先彈響一個音，然後用左手手指快速而有力地槌打同一個琴弦上更高把位的音，使其發聲，而不需要再用右手撥弦。這使得音符之間的過渡更加平滑、流暢。
+            </p>
+        </section>
+
+        <!-- Video Section (Only one video) -->
+        <section id="videos" class="mt-12 bg-gray-200 rounded-xl p-8 shadow-inner">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-8">技巧示範影片</h2>
+            
+            <div class="flex justify-center">
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-800 mt-4 mb-2 text-center">示範影片</h3>
+                    <div class="video-container w-full md:w-[700px]">
+                        <!--
+                            這是你的 Google Drive 影片嵌入碼。它使用預覽連結來確保在瀏覽器中正常顯示。
+                            如果你需要替換成其他影片，請確保你使用的是 Google Drive 提供的「嵌入項目」連結。
+                        -->
+                        <iframe
+                            src="https://drive.google.com/file/d/1rYObn-eLO6-fQcD9vrEKP2XyNGBJCReu/preview"
+                            class="w-full h-full"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="gradient-bg text-white p-6 mt-8 text-center shadow-inner">
+        <p>學習這些技巧，讓你的貝斯演奏更上一層樓！</p>
+    </footer>
+
+</body>
+</html>
